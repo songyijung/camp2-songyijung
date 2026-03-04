@@ -62,3 +62,7 @@
 - **실거래가:** 국토부 실거래가 공개 API
 - **저장:** Google Sheets (gspread)
 - **출력:** CSV + Google Sheets 탭 3개 (호가_현황 / 실거래_이력 / 비교_요약)
+
+---
+
+*이 PRD는 AI Native Camp 2기 Day 3 과제로 작성되었습니다.*
